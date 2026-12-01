@@ -90,7 +90,7 @@ Tools and technologies I've played with..
 | [skills](https://github.com/anthropics/skills) | Public repository for Agent Skills |
 | [taste-skill](https://github.com/Leonxlnx/taste-skill) | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages |
 | [assistant-ui](https://github.com/assistant-ui/assistant-ui) | Typescript/React Library for AI Chat 💬🚀 |
-| [atuin](https://github.com/atuinsh/atuin) | ✨ Making your shell magical |
+| [atuin](https://github.com/atuinsh/atuin) | ✨ Shell history and AI agent sessions, searchable, resumable and synced across machines |
 | [starship](https://github.com/starship/starship) | ☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell! |
 | [cdmon-mcp](https://github.com/blaipr/cdmon-mcp) | Unofficial MCP server and CLI for deploying files and running SQL on cdmon shared hosting |
 | [Compositor](https://github.com/robbietilton/Compositor) | The Photoshop alternative for Mac |
@@ -125,6 +125,6 @@ Tools and technologies I've played with..
 | [playwright-mcp](https://github.com/microsoft/playwright-mcp) | Playwright MCP server |
 | [cookbook](https://github.com/cursor/cookbook) |  |
 | [Verba](https://github.com/weaviate/Verba) | Retrieval Augmented Generation (RAG) chatbot powered by Weaviate |
-| [cursor-marketplace-lib](https://github.com/loyalguru/cursor-marketplace-lib) |  |
+| [cursor-marketplace-lib](https://github.com/loyalguru/cursor-marketplace-lib) | Internal Cursor plugins marketplace providing shared AI skills, agents, and rules for Loyal Guru teams |
 | [mcp-documentation-server](https://github.com/andrea9293/mcp-documentation-server) | MCP Documentation Server - Bridge the AI Knowledge Gap.  ✨ Features: Document management • Gemini integration • AI-powered semantic search • File uploads • Smart chunking • Multilingual support • Zero-setup  🎯 Perfect for: New frameworks • API docs • Internal guides  |
 <!-- LATEST_STARRED_REPOS_END -->
