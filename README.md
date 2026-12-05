@@ -86,7 +86,7 @@ Tools and technologies I've played with..
 | [kokoro](https://github.com/hexgrad/kokoro) | https://hf.co/hexgrad/Kokoro-82M |
 | [chatterbox](https://github.com/resemble-ai/chatterbox) | SoTA open-source TTS |
 | [robotics-samples](https://github.com/google-gemini/robotics-samples) |  |
-| [rea](https://github.com/morluto/rea) | Reverse engineer anything with agents, from app behavior down to native binaries. |
+| [rea](https://github.com/morluto/rea) | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM |
 | [which-ai](https://github.com/SunkenInTime/which-ai) |  |
 | [skills](https://github.com/anthropics/skills) | Public repository for Agent Skills |
 | [taste-skill](https://github.com/Leonxlnx/taste-skill) | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages |
