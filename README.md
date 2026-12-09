@@ -96,6 +96,7 @@ Tools and technologies I've played with..
 | [cdmon-mcp](https://github.com/blaipr/cdmon-mcp) | Unofficial MCP server and CLI for deploying files and running SQL on cdmon shared hosting |
 | [Compositor](https://github.com/robbietilton/Compositor) | The Photoshop alternative for Mac |
 | [artemis](https://github.com/google/artemis) | ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code.  It also achieves 99%+ success rate on AndroidWorld Benchmark. |
+| [VoiceStudio](https://github.com/debpalash/VoiceStudio) | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages. |
 | [4DAnyone](https://github.com/ant-research/4DAnyone) | [SIGGRAPH Asia 2026] 4DAnyone: Create Anyone in 4D from a Casual Monocular Video |
 | [OpenExecutive](https://github.com/ForeactLabs/OpenExecutive) | AI-powered virtual executive team — a single coherent executive persona backed by 8 specialist agents (FastAPI + Next.js). |
 | [ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it. |
@@ -126,5 +127,4 @@ Tools and technologies I've played with..
 | [cookbook](https://github.com/cursor/cookbook) |  |
 | [Verba](https://github.com/weaviate/Verba) | Retrieval Augmented Generation (RAG) chatbot powered by Weaviate |
 | [cursor-marketplace-lib](https://github.com/loyalguru/cursor-marketplace-lib) | Internal Cursor plugins marketplace providing shared AI skills, agents, and rules for Loyal Guru teams |
-| [mcp-documentation-server](https://github.com/andrea9293/mcp-documentation-server) | MCP Documentation Server - Bridge the AI Knowledge Gap.  ✨ Features: Document management • Gemini integration • AI-powered semantic search • File uploads • Smart chunking • Multilingual support • Zero-setup  🎯 Perfect for: New frameworks • API docs • Internal guides  |
 <!-- LATEST_STARRED_REPOS_END -->
