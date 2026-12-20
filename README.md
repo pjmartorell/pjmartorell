@@ -77,6 +77,8 @@ Tools and technologies I've played with..
 
 | Repository | Description |
 |------------|-------------|
+| [studio](https://github.com/amywork777/studio) | Studio: a CAD app for mechanical engineers |
+| [text-to-cad](https://github.com/earthtojake/text-to-cad) | Design physical products with AI |
 | [RuView](https://github.com/ruvnet/RuView) | π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video. |
 | [openhaystack](https://github.com/seemoo-lab/openhaystack) | Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network. |
 | [midulive](https://github.com/midudev/midulive) | Native macOS app to stream live to Twitch, YouTube, Kick, TikTok, Instagram and X at once. One hardware encode, light on your Mac. Written in Rust. |
@@ -125,6 +127,4 @@ Tools and technologies I've played with..
 | [cursortrack](https://github.com/jeremypot/cursortrack) | Track cursor usage |
 | [vertex-ai-samples](https://github.com/GoogleCloudPlatform/vertex-ai-samples) | Notebooks, code samples, sample apps, and other resources that demonstrate how to use, develop and manage machine learning and generative AI workflows using Google Cloud Vertex AI. |
 | [autoresearch](https://github.com/karpathy/autoresearch) | AI agents running research on single-GPU nanochat training automatically |
-| [orama](https://github.com/oramasearch/orama) | 🌌  A complete search engine and RAG pipeline in your browser, server or edge network with support for full-text, vector, and hybrid search in less than 2kb. |
-| [playwright-mcp](https://github.com/microsoft/playwright-mcp) | Playwright MCP server |
 <!-- LATEST_STARRED_REPOS_END -->
