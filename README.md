@@ -77,6 +77,7 @@ Tools and technologies I've played with..
 
 | Repository | Description |
 |------------|-------------|
+| [blender-anything](https://github.com/TiElixir/blender-anything) | Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses. |
 | [studio](https://github.com/amywork777/studio) | Studio: a CAD app for mechanical engineers |
 | [text-to-cad](https://github.com/earthtojake/text-to-cad) | Design physical products with AI |
 | [RuView](https://github.com/ruvnet/RuView) | π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video. |
@@ -126,5 +127,4 @@ Tools and technologies I've played with..
 | [LibreChat](https://github.com/LibreChat-AI/LibreChat) | The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone. |
 | [cursortrack](https://github.com/jeremypot/cursortrack) | Track cursor usage |
 | [vertex-ai-samples](https://github.com/GoogleCloudPlatform/vertex-ai-samples) | Notebooks, code samples, sample apps, and other resources that demonstrate how to use, develop and manage machine learning and generative AI workflows using Google Cloud Vertex AI. |
-| [autoresearch](https://github.com/karpathy/autoresearch) | AI agents running research on single-GPU nanochat training automatically |
 <!-- LATEST_STARRED_REPOS_END -->
