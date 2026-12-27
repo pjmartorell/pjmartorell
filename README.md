@@ -77,6 +77,7 @@ Tools and technologies I've played with..
 
 | Repository | Description |
 |------------|-------------|
+| [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow. |
 | [blender-anything](https://github.com/TiElixir/blender-anything) | Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses. |
 | [studio](https://github.com/amywork777/studio) | Studio: a CAD app for mechanical engineers |
 | [text-to-cad](https://github.com/earthtojake/text-to-cad) | Design physical products with AI |
@@ -126,5 +127,4 @@ Tools and technologies I've played with..
 | [gemini-watermark-remover](https://github.com/mailshere212-ux/gemini-watermark-remover) | Tool to remove Gemini AI & Nanobanana watermarks from Images |
 | [LibreChat](https://github.com/LibreChat-AI/LibreChat) | The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone. |
 | [cursortrack](https://github.com/jeremypot/cursortrack) | Track cursor usage |
-| [vertex-ai-samples](https://github.com/GoogleCloudPlatform/vertex-ai-samples) | Notebooks, code samples, sample apps, and other resources that demonstrate how to use, develop and manage machine learning and generative AI workflows using Google Cloud Vertex AI. |
 <!-- LATEST_STARRED_REPOS_END -->
