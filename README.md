@@ -77,7 +77,7 @@ Tools and technologies I've played with..
 
 | Repository | Description |
 |------------|-------------|
-| [ARTEX](https://github.com/BaaRai/ARTEX) | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. |
+| [ARTEX](https://github.com/BaaRai/ARTEX) | Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes. |
 | [volta](https://github.com/jcllobet/volta) | VOLTA: fes una volta per Barcelona. The whole city as a browser game. |
 | [founder-skill](https://github.com/Jakeschincariol/founder-skill) | Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a consumer panel of 100 buyer agents. Free, MIT. |
 | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow. |
